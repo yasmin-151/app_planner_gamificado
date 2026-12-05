@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fundo: #DDD3C9;
+  --color-card: #ECC4C3;
+  --color-card-suave: #F5EBE6;
+  --color-destaque: #B97D7B;
+  --color-progresso: #928E5E;
+  --color-positivo: #575527;
+  --color-texto: #2D2624;
+  --color-texto-suave: #6B5E5B;
+}
+
+body {
+  background-color: var(--color-fundo);
+  color: var(--color-texto);
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+}
